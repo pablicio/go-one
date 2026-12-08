@@ -1,6 +1,6 @@
 # Capítulos — Go One
 
-Uma pasta por capítulo, com os arquivos **inteiros** daquele ponto do
+Uma pasta por capítulo, com os arquivos daquele ponto do
 livro, e um `roda.sh` que executa tudo na ordem do texto:
 
 ```bash
